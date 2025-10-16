@@ -1,0 +1,177 @@
+/* 🌸 General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+body {
+  background: linear-gradient(rgba(116, 185, 255, 0.85), rgba(162, 155, 254, 0.85)),
+              url('https://wallpapers.com/images/featured-full/1920x1080-disney-jttfb7e6oygvqqb6.jpg') no-repeat center center fixed !important;
+  background-size: cover !important;
+  color: #333;
+  min-height: 100vh;
+}
+
+
+/* 🌸 Header */
+header {
+  background-color: #b19cd9;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 28px;
+  letter-spacing: 1px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+/* 🌼 Container */
+.container {
+  max-width: 900px;
+  background: white;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+/* 🌺 Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+label {
+  font-weight: 600;
+  color: #2d3436;
+}
+
+
+input, select {
+  padding: 10px;
+  border: 1px solid #b2bec3;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+
+input:focus, select:focus {
+  border-color: #b19cd9;
+  outline: none;
+  box-shadow: 0 0 5px #b19cd9;
+}
+
+
+/* 🌸 Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+
+th, td {
+  border: 1px solid #e9d3ff;
+  padding: 12px;
+  text-align: left;
+}
+
+
+th {
+  background-color: #b19cd9;
+  color: white;
+}
+
+
+tr:nth-child(even) {
+  background-color:  #e9d3ff;
+}
+
+
+/* 🎨 Base Button Style */
+a.btn {
+  display: inline-block;
+  margin-top: 10px;
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+
+/* 💚 Add Button */
+.btn-add {
+  background-color:  #e9d3ff; /* Green */
+}
+
+
+.btn-add:hover {
+  background-color: #55efc4;
+}
+
+
+/* ✏️ Edit Button */
+.btn-edit {
+  background-color: #0984e3; /* Blue */
+}
+
+
+.btn-edit:hover {
+  background-color: #e9d3ff; /* Light Blue */
+}
+
+
+/* 🗑️ Delete Button */
+.btn-delete {
+  background-color: #b19cd9 !important; /* Brighter Red */
+}
+
+
+.btn-delete:hover {
+  background-color:  #e9d3ff!important; /* Softer Red */
+}
+.center-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-square-box {
+  width: 350px;
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-square-box header {
+  background: none;
+  color: #6c47b7;
+  font-size: 32px;
+  box-shadow: none;
+  margin-bottom: 10px;
+  padding: 0;
+}
+
+.home-btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  margin-top: 30px;
+}
+
+.home-btn-group .btn {
+  width: 100%;
+  text-align: center;
+}
